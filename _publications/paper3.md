@@ -7,7 +7,7 @@ date: 2025-1-1
 status: 'working'
 layout: single
 header:
-  overlay_image: https://www.abdulrazzaktamim.com/images/publications/subsidies-header.png
+  overlay_image: https://www.abdulrazzaktamim.com/images/publications/subsidies-header.jpg
   overlay_filter: 0.3
   caption: "Syrian refugees in Jordan host communities"
 co_authors: 'Sam Leone, [Edward Miguel](http://emiguel.econ.berkeley.edu/), [Bailey Palmer](https://baileypalmer.github.io/), [Sandra Rozo](https://www.sandrarozo.net/), [Emma Smith](https://sites.harvard.edu/emmasmith/), and [Sarah Stillman](https://cega.berkeley.edu/person/sarah-stillman/)'

@@ -1,7 +1,7 @@
 ---
 title: "Depression, Poverty, and Cash: Experimental Evidence from a Refugee Camp"
 collection: publications
-permalink: /publication/water-bills
+permalink: /publication/depression-poverty-cash
 date: 2025-10-10
 status: 'wip'
 venue: ""

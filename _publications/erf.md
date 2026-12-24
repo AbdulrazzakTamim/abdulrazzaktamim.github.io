@@ -7,7 +7,7 @@ date: 2026-06-01
 status: 'working'
 layout: single
 header:
-  overlay_image: https://www.abdulrazzaktamim.com/images/publications/refugees2025.png
+  overlay_image: https://www.abdulrazzaktamim.com/images/publications/refugees2025.jpg
   overlay_filter: 0.3
   caption: ""
 co_authors: '[Caroline Krafft](https://carolinekrafft.com/)'
