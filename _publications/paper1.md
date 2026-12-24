@@ -7,7 +7,7 @@ status: 'published'
 venue: 'Oxford Review of Economic Policy'
 layout: single
 header:
-  overlay_image: https://www.abdulrazzaktamim.com/images/publications/oxrep-header.png
+  overlay_image: https://www.abdulrazzaktamim.com/images/publications/oxrep-header.jpg
   overlay_filter: 0.4
   caption: "Syrian Refugee Life Study"
 co_authors: '[Edward Miguel](http://emiguel.econ.berkeley.edu/), [Bailey Palmer](https://baileypalmer.github.io/), [Sandra Rozo](https://www.sandrarozo.net/), [Emma Smith](https://sites.harvard.edu/emmasmith/), and [Sarah Stillman](https://cega.berkeley.edu/person/sarah-stillman/)'

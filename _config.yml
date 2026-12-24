@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Abdulrazzak Tamim"
 title_separator          : "-"
 name                     : &name "Abdulrazzak Tamim"
-description              : &description "personal description"
+description              : &description "Abdulrazzak Tamim is an economist and a Scientist at Uber with a PhD in Economics from UC Berkeley."
 url                      : https://www.abdulrazzaktamim.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "AbdulrazzakTamim/abdulrazzaktamim.github.io"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Abdulrazzak Tamim"
   avatar           : "profile.jpg"
-  bio              : "Economics PhD Candidate"
+  bio              : "Economist | Scientist at Uber"
   location         : "Berkeley, CA"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=5ClPY7gAAAAJ&hl=en"
